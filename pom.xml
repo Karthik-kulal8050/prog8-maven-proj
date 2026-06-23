@@ -30,6 +30,18 @@
   <build>
     <pluginManagement><!-- lock down plugins versions to avoid using Maven defaults (may be moved to parent pom) -->
       <plugins>
+        <plugin>
+          <artifactId>maven-jar-plugin</artifactId>
+          <version>3.1.0</version>
+          <configuration>
+              <archive>
+              <manifest>
+                  <addClasspath>true</addClasspath>
+                  <mainClass>com.mvit.App</mainClass> <!-- Replace with main class-->
+              </manifest>
+              </archive>
+          </configuration>
+          </plugin>
         <!-- clean lifecycle, see https://maven.apache.org/ref/current/maven-core/lifecycles.html#clean_Lifecycle -->
         <plugin>
           <artifactId>maven-clean-plugin</artifactId>
